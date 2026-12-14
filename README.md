@@ -69,7 +69,7 @@ System Design • Automation • AI Tools • Dev Productivity • DevOps <br><b
     <a href="https://www.linkedin.com/in/angelo-l-411b81246/">
       <img src="https://img.shields.io/badge/LinkedIn-Angelo%20Loreno-00F7A5?style=for-the-badge&logo=linkedin&logoColor=black" />
     </a>
-    <a href="mailto:YOUR_EMAIL@gmail.com">
+    <a href="mailto:angelo.loreno@protonmail.com">
       <img src="https://img.shields.io/badge/Email-Angelo%20Loreno-00F7A5?style=for-the-badge&logo=gmail&logoColor=black" />
     </a>
   </div>
