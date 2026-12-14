@@ -33,9 +33,9 @@ mindset     : build → break → learn → automate
 | Category   | Stack |
 |------------|------|
 | 💻 Languages | JavaScript, PHP |
-| 🎨 Frontend | Vanilla JS, React |
-| ⚙️ Backend  | Laravel, Livewire, Filament |
-| 🗄️ Database | MySQL |
+| 🎨 Frontend | Vanilla JS, React, Tailwind |
+| ⚙️ Backend  | Express JS, Laravel, Livewire, Filament |
+| 🗄️ Database | MySQL, SQLite|
 | 🛠️ Tools    | Git, GitHub, TablePlus, Figma, Postman, Bruno, DigitalOcean, Zoho, Codex |
 </div>
 
