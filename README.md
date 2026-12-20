@@ -5,8 +5,8 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=00F7A5&center=true&vCenter=true&width=700&lines=Tech+Buddy+%E2%80%A2+System+Builder+%E2%80%A2+Automation+Explorer;Development+%E2%80%A2+DevOps+%E2%80%A2+Automation+%E2%80%A2+AI;Still+learning%2C+still+building+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <p>
-  <img src="https://img.shields.io/badge/Role-Tech%20Staff-00F7A5?style=for-the-badge&logo=terminal&logoColor=black" />
-  <img src="https://img.shields.io/badge/Focus-DevOps%20%7C%20Automation%20%7C%20AI-111111?style=for-the-badge&logo=githubactions&logoColor=00F7A5" />
+  <img src="https://img.shields.io/badge/Role-Software%20Developer-00F7A5?style=for-the-badge&logo=terminal&logoColor=black" />
+  <img src="https://komarev.com/ghpvc/?username=itsme-angeloo&label=PROFILE+VIEWS&color=00F7A5&style=for-the-badge&base=1345" />
   <img src="https://img.shields.io/badge/Stack-Laravel%20%7C%20React%20%7C%20Node.js-00F7A5?style=for-the-badge&logo=codeforces&logoColor=black" />
 </p>
 
