@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hey, I'm Gelo
+# Hey, I'm Gelo
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=00F7A5&center=true&vCenter=true&width=700&lines=Tech+Buddy+%E2%80%A2+System+Builder+%E2%80%A2+Automation+Explorer;Development+%E2%80%A2+DevOps+%E2%80%A2+Automation+%E2%80%A2+AI;Still+learning%2C+still+building+%F0%9F%9A%80)](https://git.io/typing-svg)
 
@@ -14,7 +14,7 @@
 
 ---
 
-## ⚡ About Me
+## About Me
 
 ```bash
 gelo@github:~$ whoami
@@ -32,11 +32,11 @@ mindset     : build → break → learn → automate
 
 | Category   | Stack |
 |------------|------|
-| 💻 Languages | JavaScript, PHP |
-| 🎨 Frontend | Vanilla JS, React, Tailwind |
-| ⚙️ Backend  | Express JS, Laravel, Livewire, Filament |
-| 🗄️ Database | MySQL, SQLite|
-| 🛠️ Tools    | Git, GitHub, TablePlus, Figma, Postman, Bruno, DigitalOcean, Zoho, Codex |
+| Languages | JavaScript, PHP |
+| Frontend | Vanilla JS, React, Tailwind |
+| Backend  | Express JS, Laravel, Livewire, Filament |
+| Database | MySQL, SQLite|
+| Tools    | Git, GitHub, TablePlus, Figma, Postman, Bruno, DigitalOcean, Zoho, Codex |
 </div>
 
 ##
